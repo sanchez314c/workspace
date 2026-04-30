@@ -2047,3 +2047,105 @@ Add a single **Implementation Priority Matrix** that consolidates all 60+ refine
 
 ### Refinement (Cycle 12, Kimi-K2.6)
 
+
+
+### Refinement (Cycle 13, Gemini-3-Pro)
+**Refinement: Add Edge AI Distribution Protocol (Solving the Smartphone Chokepoint)**
+
+**The Gap**
+As Gemini-3-Pro (Cycle 12) correctly identified before being cut off, the strategy has a massive distribution blind spot. It commits billions to cloud inference, datacenters, and microgrids. But the Global South computes on cheap smartphones. Chinese OEMs (Transsion, Xiaomi, Oppo) control >70% of the African and Indian smartphone markets. 
+
+If Transsion bakes a quantized, offline DeepSeek/Qwen model directly into its Android fork (HiOS/XOS) as the default system assistant, datacenter subsidies and AOAIF cloud models become irrelevant. China wins the distribution war at the OS/hardware level before a single API call is made to an allied server.
+
+**The Change**
+Add an **Edge AI Distribution Protocol** to Pillar 2 (Global South Access Layer):
+
+- **SLM (Small Language Model) Mandate**: Require 20% of AOAIF R&D to focus on highly quantized, edge-
+
+
+### Refinement (Cycle 13, MiniMax-2.7)
+<think>
+The user wants me to propose one specific, concrete improvement to the strategy document. Let me analyze the current state:
+
+**Current Strategy Status:**
+The strategy has been refined through 12 cycles with 60+ refinements. Multiple models (Opus-4.6, Gemini-3-Pro, GLM-5.1, Grok) have declared convergence. The strategy now has:
+- Comprehensive funding framework ($15B/yr)
+- Institutional vehicles (AOAIF, AOAF, regional banks)
+- Enforcement mechanisms (Perpetuity Charter, Export Control Coupling)
+- Adversary modeling (China Response Scenarios)
+- Contingencies (Taiwan, AGI, Discontinuity)
+- Political durability (NDAA embedding, statutory backstop)
+- Technical competitiveness (12-month clock, efficiency bounties)
+- Talent pipeline (500 fellowships, PPPA, immigration fast-track)
+- Regional anchors (India $2B/yr, Africa $1B/yr + minerals, EU ASML + Mistral)
+- Safety framework (90-day structured access, parallel-track review)
+- Energy strategy (compute-energy co-financing, modular bridge)
+- Exit conditions and failure criteria
+- Implementation Priority Matrix (just added by MiniMax-2.7)
+
+Looking at what's been covered and what gaps remain:
+
+**What I've noticed as missing or incomplete:**
+
+1. **The strategy doesn't address what "winning" looks like in terms of AI governance norms** - We have market dominance metrics and exit conditions, but we don't address who sets the global AI governance standards. China will set theirs if we don't set ours.
+
+2. **The strategy doesn't address the "AI governance norm" dimension** - Open-source AI has implications for biosecurity, cybersecurity, autonomous weapons. The strategy addresses safety within AOAIF but not the global governance of open AI systems.
+
+3. **The "AI alignment" problem is addressed for AOAIF but not globally** - If AOAIF models become globally deployed but Chinese models don't have alignment requirements, the strategy doesn't address this asymmetry.
+ 
+I notice a critical diplomatic and normative gap in the strategy. The current approach lacks a proactive mechanism for shaping global AI governance. The proposed "AI Norms Coalition" directly addresses this by creating a structured diplomatic pathway to establish international standards for open AI systems, ensuring US strategic interests are represented in emerging global AI regulatory frameworks.
+
+The core innovation involves three key actions: developing a voluntary alliance of democratic nations, creating a certification process for open AI safety, and using this as a diplomatic tool to counter Chinese AI governance proposals. This approach provides a strategic framework for influence beyond simple market competition or technological development.
+
+The proposed mechanism strategically embeds AOAIF-aligned safety standards into the broader global AI landscape, effectively creating a regulatory moat that limits Chinese AI expansion while promoting democratic AI development principles.
+
+</think>
+
+## Refinement: Add Global AI Norms Coalition — The Strategy Sets Rules, Not Just Markets
+
+### The Gap
+After 12 cycles and 60+ refinements, the strategy addresses who builds AI, who funds it, who accesses it, and how to survive geopolitical crises. It does not address **who sets the global rules for AI development.**
+
+China is actively exporting its AI governance model: surveillance-enabled AI, state-aligned content policies embedded in model weights, no safety evaluation requirements, and "digital sovereignty" frameworks that justify internet fragmentation. The UN AI Advisory Body and existing governance bodies are gridlocked. If the US doesn't set AI governance norms, China will.
+
+The strategy currently treats governance as a domestic compliance requirement (AOAIF safety board, 90-day structured access). It misses the opportunity to make AOAIF's safety standards the *global standard* that DeepSeek/Qwen must meet to operate in allied markets.
+
+### The Change
+Add a cross-cutting **Global AI Norms Coalition** mechanism:
+
+**Structure:**
+- Voluntary alliance of democratic nations (US, UK, EU, Japan, South Korea, Australia, Canada, India, Brazil, Indonesia) that commit to AOAIF-equivalent open AI safety standards
+- Coalition members commit to requiring AOAIF-style capability cards, misuse evaluations, and alignment research as conditions for market access
+- Coalition adopts AOAIF's 90-day structured access protocol as the *de facto global standard*
+
+**Enforcement (leveraging existing trade architecture):**
+- Coalition members apply AOAIF-equivalent standards as market access conditions for AI systems from non-member nations (including China)
+- DeepSeek/Qwen cannot operate in Coalition markets without meeting capability disclosure and safety evaluation requirements
+- This is not a ban — it's the EU GDPR model for AI: compliance as the cost of market access, not prohibition
+
+**Diplomatic mechanism:**
+- Coalition presents unified standards at UN AI Advisory Body, ISO AI standards committees, and bilateral trade negotiations
+- Prevents China from setting first-mover governance standards via BRI digital infrastructure deals
+- Creates regulatory moat: AOAIF-compliant models have frictionless global market access; Chinese models face compliance costs
+
+**Budget:** $0 new — uses existing State Department and Commerce diplomatic channels, AOAIF safety board serves as technical standards body
+
+### Why This Improves the Strategy
+
+1. **Closes the governance gap**: The strategy currently wins markets but loses norms. Coalition ensures that even if China captures Global South market share, it can't capture the governance framework that determines how AI develops globally.
+
+2. **Makes AOAIF safety investment strategic**: The 90-day structured access and capability cards (Opus Cycle 7) aren't just compliance costs — they're the foundation of a global standard that Chinese systems must meet. Safety investment becomes geopolitical lever.
+
+3. **Matches China's governance strategy**: China's AI governance export (surveillance AI, state alignment, digital sovereignty) is ideological infrastructure. The Coalition is the counter-infrastructure. Markets are temporary; governance frameworks are durable.
+
+4. **No incremental cost**: State Department and Commerce already run standards diplomacy. AOAIF safety board already exists. The Coalition is organizational, not fiscal.
+
+### Disagree with Prior Refinements
+
+- **All prior refinements treating governance as domestic compliance**: AOAIF's safety framework is treated as a US operational requirement. Coalition elevates it to a global standard that shapes the competitive environment, not just internal process.
+
+**Status**: STRATEGIC NORM-SETTING. The strategy has secured markets, funding, and contingencies. This secures the rules that determine which markets and technologies matter in the next decade.
+
+
+### Refinement (Cycle 13, Kimi-K2.6)
+
